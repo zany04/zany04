@@ -1,9 +1,17 @@
 # 💫 About Me:
 Hi there! I'm a Computer Science (Hons.) Multimedia Computing student at Universiti Teknologi MARA (UiTM) who has completed industrial training and is currently awaiting graduation.<br><br>I'm passionate about hands-on development—whether it's designing responsive front-ends, setting up back-end APIs and MySQL databases, or building lightweight mobile apps with Firebase. I'm always learning new tools and refining my code to solve real-world problems.<br><br>Currently seeking an entry-level role in web, application, or mobile development where I can contribute, grow, and ship useful products.
 
-
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syafiqizzani) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:izzanisyafiq22@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/syafiqizzani">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" align="absmiddle" />
+  </a>
+  &nbsp;<strong>Syafiq Izzani</strong>
+  <br />
+  <br />
+  📧 Email: <a href="mailto:izzanisyafiq22@gmail.com">izzanisyafiq22@gmail.com</a>
+</p>
+
 
 
 # 💻 Tech Stack:
