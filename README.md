@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there! I'm a Computer Science (Hons.) Multimedia Computing student at Universiti Teknologi MARA (UiTM) who has completed industrial training and is currently awaiting graduation.<br><br>I'm passionate about hands-on development—whether it's designing responsive front-ends, setting up back-end APIs and MySQL databases, or building lightweight mobile apps with Firebase. I'm always learning new tools and refining my code to solve real-world problems.<br><br>Currently seeking an entry-level role in web, application, or mobile development where I can contribute, grow, and ship useful products.
+Hi there! I'm a Computer Science (Hons.) Multimedia Computing student at Universiti Teknologi MARA (UiTM) who has completed industrial training and is currently awaiting graduation.<br><br>I'm passionate about hands-on development—whether it's designing responsive front-ends, setting up back-end APIs and MySQL databases, or building mobile apps. I'm always learning new tools and refining my code to solve real-world problems.<br><br>Currently seeking an entry-level role in web, application, or mobile development where I can contribute, grow, and ship useful products.
 
 ## 🌐 Socials:
 <p align="left">
